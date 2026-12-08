@@ -1,0 +1,2 @@
+# tkinter-routine-tracker
+Tkinterを使用して曜日ベースのルーティン管理を行うサンプルプログラム
